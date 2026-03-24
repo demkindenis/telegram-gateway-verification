@@ -7,7 +7,8 @@ from telegram_gateway_verification import (
     TelegramGatewayValidationError,
 )
 
-TELEGRAM_GATEWAY_TOKEN = "AAHFDgAAnljF171-UdEEF3uyw2JSBNZ00p0o8s7yC7c4Wg"
+# You can get your token here: https://gateway.telegram.org/account/api
+TELEGRAM_GATEWAY_TOKEN = "AAHFDgAAnljF171-UdEEF3uyw2JSBNZ00p0o8s7yC7c4Wg"  # This is just an example (it doesn't work)
 
 
 def main() -> None:
@@ -19,7 +20,7 @@ def main() -> None:
 
     client = TelegramGatewayClient(api_token=api_token)
     result = client.send_verification_message(
-        phone_number="+79879796038",
+        phone_number="+79998887766",
         code_length=6,
         ttl=60,
     )
